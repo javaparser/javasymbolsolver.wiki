@@ -1,3 +1,21 @@
+# Version 0.3.1
+
+Clean up of Model
+
+# Version 0.3.2
+
+Clean up of Logic
+
+# Version 0.3.3
+
+Clean up of Core
+
+# Version 0.3.4
+
+Documentation
+
 # Version 0.4.0
+
+The goal for this review is to clean up the code.
 
 # Version 1.0.0
