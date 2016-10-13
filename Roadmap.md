@@ -20,4 +20,5 @@ Documentation
 
 # Towards Version 1.0.0
 
-Ensure code coverage
+* Ensure extremely high code coverage
+* Enforce code style
